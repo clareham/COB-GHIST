@@ -2,6 +2,10 @@
 
 GHIST challenge with Chicago Open Bioinformatics.
 
+## Abstract
+
+We developed a modular Nextflow pipeline to evaluate population-genetic tools for the GHIST 2026 demographic-history, selective-sweep, and relatedness challenges. Using testing datasets while excluding held-out final data, the pipeline combined reproducible software environments, resumable execution, and independent failure handling to assess tool compatibility, computational feasibility, and challenge-target coverage. Analyses integrated PSMC, MSMC2, fastsimcoal2, and mrpast for demographic inference; SweepFinder2 and FlexSweep for sweep detection; and PLINK2/KING, ngsRelate, and ADMIXTURE for kinship and ancestry estimation. Preprocessing repaired malformed VCF headers, removed duplicated coordinates and multiallelic or non-SNP records, and propagated excluded-site masks to callable-length-aware demographic methods. Low-coverage BAM workflows applied reference-based calling with quality and depth filters, while accessible-region and coding-region masks supported sweep scans and selected demographic analyses. Method-specific choices included folded frequency spectra for SweepFinder2 and complete phased genotypes, a reference-ancestral assumption, and accessibility and probability thresholds for FlexSweep. Tool selection prioritized compatible inputs, supported installation paths, and relevance to challenge objectives, excluding time-series methods from single-time-point datasets, redundant phasing, and genotype-based methods from precomputed IBD-segment inputs. Comparative reports consolidated demographic trajectories, sweep candidates, ancestry proportions, and kinship estimates, identifying operationally viable tools, cross-method differences, and gaps in challenge coverage.
+
 ## Installation & Setup
 
 With [Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html)
